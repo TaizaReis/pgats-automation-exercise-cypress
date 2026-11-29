@@ -1,0 +1,13 @@
+{
+  "senhaPadrao": "Teste@123",
+  "diaNascimento": "10",
+  "mesNascimento": "May",
+  "anoNascimento": "1995",
+  "empresa": "PGATS QA",
+  "endereco": "Rua Automacao, 123",
+  "pais": "United States",
+  "estado": "California",
+  "cidade": "Los Angeles",
+  "cep": "90001",
+  "telefone": "11999999999"
+}
